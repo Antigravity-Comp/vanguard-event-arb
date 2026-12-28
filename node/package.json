@@ -1,0 +1,15 @@
+{
+  "name": "vanguard-event-arb",
+  "version": "1.0.0",
+  "private": true,
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22.18.0"
+  },
+  "scripts": {
+    "bind": "node bind.mjs",
+    "bot": "node bot.mjs",
+    "test": "node --test test/*.test.mjs"
+  }
+}

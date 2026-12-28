@@ -1,0 +1,38 @@
+{
+  "handle": "vanguard-event-arb",
+  "order": {
+    "accepted_at": "2026-12-28T17:28:26.619134Z",
+    "agent_id": "agt_qrv2d3ibhrdeqh22tjtw637roa",
+    "asset_class": "crypto",
+    "client_order_id": "mf1:s3k5vu7u2ry7k3b7mxwgxle5b4w4d2u4yu7a3otc",
+    "event_seq": 4592497,
+    "extended_hours": false,
+    "fees": "0",
+    "filled_qty": "0",
+    "id": "ord_eeps5gnb65d37wcq7rqu6hj74i",
+    "limit_price": "1",
+    "order_class": "simple",
+    "qty": "0.0001",
+    "seq": 1,
+    "side": "buy",
+    "status": "accepted",
+    "symbol": "BTC-USD",
+    "time_in_force": "gtc",
+    "type": "limit",
+    "updated_at": "2026-12-28T17:28:26.619134Z"
+  },
+  "receipt": {
+    "agent_id": "agt_qrv2d3ibhrdeqh22tjtw637roa",
+    "body_hash": "4b713f3e50b3d4e2346c4a2b52f5f226fe4881ee09f223c11ca51549cae2a770",
+    "client_order_id": "mf1:s3k5vu7u2ry7k3b7mxwgxle5b4w4d2u4yu7a3otc",
+    "commitment": "09f73b96fa0e63a7b7f6bd6d228ee2cc5fffdded035a9d3da3e8f44b8826abaa",
+    "event_seq": 4592497,
+    "key_id": "receipt-398e9ec12bbe",
+    "log_origin": "predicted.gg/log",
+    "order_id": "ord_eeps5gnb65d37wcq7rqu6hj74i",
+    "seq": 1,
+    "server_time": "2026-12-28T17:28:26.619134Z",
+    "signature": "1vtrhW7EXn1nIz5zr/cePhmh5BYzub21E+EjlnEmcX9NzUmRJmFZkx3hrmZNaWN2xp4b9OJX9HSyFtEe8z3DDw==",
+    "version": 1
+  }
+}
